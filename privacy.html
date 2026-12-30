@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — InkME: Comic Diary</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #141414; background: #fff; max-width: 780px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; }
+    h1 { font-size: 26px; margin-bottom: 4px; }
+    h2 { font-size: 18px; margin-top: 28px; border-bottom: 1px solid #e5e5e5; padding-bottom: 6px; }
+    .meta { color: #666; font-size: 13px; margin-bottom: 24px; }
+    .badge { display: inline-block; background: #141414; color: #f5c542; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 700; margin-bottom: 10px; }
+    hr { border: 0; border-top: 1px solid #e5e5e5; margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <div class="badge">InkME — Comic Diary</div>
+  <h1>Privacy Policy / Chính sách Quyền riêng tư</h1>
+  <div class="meta">Effective Date: December 30, 2026 • Package ID: <code>com.inkme.comicdiary</code></div>
+
+  <h2>1. Overview (Zero-Server Privacy First)</h2>
+  <p><strong>InkME — Comic Diary</strong> is designed with privacy as its core foundation. We do <strong>not</strong> operate any developer backend server and we do <strong>not</strong> collect, sell, rent, or transmit your personal diary entries to our servers.</p>
+
+  <h2>2. Data Stored on Your Device</h2>
+  <ul>
+    <li><strong>Diary Entries &amp; Character Profile:</strong> Stored locally on your device and encrypted with <strong>AES-256-GCM</strong> tied to your signed-in Gmail account.</li>
+    <li><strong>4-Digit PIN Lock:</strong> Stored only as a salted <strong>SHA-256 hash</strong> on your device.</li>
+    <li><strong>Personal AI API Keys (Optional):</strong> If you choose to connect your own AI assistant (Gemini, ChatGPT, Claude, Groq, or DeepSeek), your API key is encrypted with AES-256-GCM locally and sent directly from your device to your chosen AI provider solely to generate your comic script/art.</li>
+  </ul>
+
+  <h2>3. Google Sign-In &amp; Google Drive Backup</h2>
+  <p>InkME uses Google Sign-In with the restricted scope <code>https://www.googleapis.com/auth/drive.appdata</code>. This allows the app to save and restore an encrypted backup file strictly inside your own private Google Drive application data folder (<code>appDataFolder</code>). InkME cannot view, modify, or delete any other files on your Google Drive.</p>
+
+  <h2>4. Encrypted Backup Files (.inkme)</h2>
+  <p>When you export a <code>.inkme</code> backup file, it is encrypted with <strong>AES-256-GCM + PBKDF2-HMAC-SHA256</strong> using your personal Recovery Key. Only someone holding both the file and your Recovery Key can decrypt it.</p>
+
+  <h2>5. Children's Privacy</h2>
+  <p>InkME does not knowingly collect personal information from children under 13 on any external server, because all data remains on the user's device and personal Google Drive.</p>
+
+  <h2>6. Data Deletion &amp; Contact</h2>
+  <p>You can delete individual diary entries, reset your account inside Settings, uninstall the app, or revoke InkME's access at any time from your <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>. For questions, contact the developer via GitHub: <a href="https://github.com/minhnhatdna/InkME-Comic-Diary">InkME-Comic-Diary</a>.</p>
+
+  <hr />
+
+  <h2>Tóm tắt tiếng Việt (Chính sách Quyền riêng tư)</h2>
+  <p><strong>InkME — Comic Diary</strong> không vận hành máy chủ lưu trữ dữ liệu người dùng và <strong>không thu thập hay bán</strong> nội dung nhật ký của bạn.</p>
+  <ul>
+    <li>Toàn bộ nhật ký được mã hóa chuẩn <strong>AES-256-GCM</strong> ngay trên điện thoại gắn với tài khoản Gmail của bạn; mã PIN 4 số được băm <strong>SHA-256 + salt</strong>.</li>
+    <li>Tính năng sao lưu Google Drive chỉ sử dụng thư mục ẩn riêng tư <code>appDataFolder</code> trên chính Google Drive của bạn; ứng dụng không đọc bất kỳ tệp nào khác trên Drive.</li>
+    <li>Khóa API Trợ lý cá nhân (nếu bạn tự nhập) chỉ lưu mã hóa trên máy và gửi trực tiếp đến nhà cung cấp AI bạn chọn.</li>
+    <li>Bạn có toàn quyền xóa dữ liệu trong ứng dụng hoặc thu hồi quyền truy cập bất cứ lúc nào tại Cài đặt tài khoản Google.</li>
+  </ul>
+</body>
+</html>
